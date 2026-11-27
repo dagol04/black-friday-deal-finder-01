@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Beacon checks real Black Friday and Cyber Monday prices at the store, then tells you which cuts are genuine. 26 deals, checked 27 November 2026.">
+<title>Beacon — Black Friday Deal Finder</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b1220'/%3E%3Cpath d='M16 6l7 10-7 10-7-10z' fill='%23f79009'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="masthead">
+  <div class="masthead-inner">
+    <a class="brand" href="#/">
+      <span class="brand-mark" aria-hidden="true">&#9670;</span>
+      <span class="brand-name">Beacon</span>
+      <span class="brand-tag">Black Friday Deal Finder</span>
+    </a>
+    <nav class="masthead-nav" aria-label="Sections">
+      <a href="#/" data-nav="deals">All deals</a>
+      <a href="#/new-lows" data-nav="new-lows">New lows</a>
+      <a href="#/about" data-nav="about">How we check</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-inner">
+    <p class="hero-kicker">Black Friday &middot; 27 November 2026 &middot; Cyber Monday 30 November</p>
+    <h1>Every price checked. Only the real cuts kept.</h1>
+    <p class="hero-sub">We read each sale price at the store or in a deals roundup that names the store, on 27 November 2026, and marked every deal as a <strong>new low</strong>, a <strong>strong price</strong> or a <strong>routine sale</strong> — with the evidence on the card.</p>
+    <p class="hero-stats" id="hero-stats">Loading deals&hellip;</p>
+  </div>
+</section>
+
+<main id="app" class="app" aria-live="polite"></main>
+
+<footer class="colophon">
+  <div class="colophon-inner">
+    <h2>How a deal gets on this page</h2>
+    <ol>
+      <li><strong>Find it.</strong> We look at the store's own page or a deals roundup that names the store and quotes the price.</li>
+      <li><strong>Check it.</strong> Sale price, usual price and discount must add up. The check time and the source are printed on every card.</li>
+      <li><strong>Judge it.</strong> A new low beats the lowest price we have seen for that product. A strong price is a genuine cut that is not a record. A routine sale is a cut that shows up often, or a usual price that was never really charged.</li>
+      <li><strong>Re-check before you buy.</strong> Prices move and stock runs out. The store link on each card goes to the product at that store.</li>
+    </ol>
+    <p class="colophon-note">All prices in US dollars, as read on 27 November 2026. Beacon is an independent deal finder and is not affiliated with any store listed. Store names and product names belong to their owners; links go to the store, never through a tracker we run.</p>
+  </div>
+</footer>
+</body>
+</html>
